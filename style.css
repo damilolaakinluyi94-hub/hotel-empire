@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 20px;
+}
+
+.balance-card {
+    background: #1e293b;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.balance-card h1 {
+    font-size: 32px;
+    color: #22c55e;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background: #3b82f6;
+    color: white;
+}
+
+.hotel-box {
+    background: #1e293b;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.menu {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #111827;
+    padding: 10px;
+}
